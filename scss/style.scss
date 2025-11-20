@@ -1,0 +1,165 @@
+@use "base" as *;
+@use "pages" as *;
+@use "vendors" as *;
+
+body {
+  background-color: #f0e7d3; /* 淡いベージュっぽい色 */
+  font-family: "DotGothic16", monospace, sans-serif;
+  color: #3b2f2f; /* 濃いブラウン */
+  margin: 0;
+  padding: 20px;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  height: 90vh;
+}
+
+.container02 {
+  background-color: #faf7f0; /* 明るいクリーム色 */
+  border: 4px solid #3b2f2f; /* 太い濃い枠線 */
+  border-radius: 12px;
+  padding: 30px 40px;
+  width: 420px;
+  box-shadow: 4px 4px 0 #b4a18e; /* ドットっぽい影 */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#pokemonImage {
+  width: 192px; /* DS時代はだいたいこのくらいの大きさ */
+  height: auto;
+  border: 3px solid #3b2f2f;
+  background-color: #c6bca8; /* ドット絵のキャンバス感 */
+  margin-bottom: 12px;
+  image-rendering: pixelated; /* ピクセルを荒く表示 */
+}
+
+#pokemonImage:hover {
+  transform: scale(1.05) translateY(-5px); /* 少し大きくなって浮く */
+  box-shadow: 0 8px 15px rgba(59, 47, 47, 0.4); /* 影をつけて浮いて見せる */
+  cursor: pointer; /* クリックできそうな感じに */
+}
+
+#pokemonName {
+  font-size: 1.8rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 8px;
+  text-transform: capitalize;
+}
+
+#pokemonType {
+  font-size: 1.1rem;
+  margin-bottom: 18px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+}
+
+.line {
+  width: 100%;
+  height: 3px;
+  background-color: #3b2f2f;
+  margin: 15px 0 20px;
+  box-shadow: 0 0 0 1px #b4a18e inset; /* ドット風の立体感 */
+}
+
+#searchForm {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+#pokemonNumber {
+  width: 80px;
+  padding: 6px 10px;
+  font-size: 1.2rem;
+  border: 3px solid #3b2f2f;
+  border-radius: 4px;
+  background-color: #fff8e7;
+  color: #3b2f2f;
+  font-weight: 600;
+  text-align: center;
+  outline-offset: 2px;
+  font-family: "DotGothic16", monospace, sans-serif;
+  /* ピクセルっぽく */
+  image-rendering: pixelated;
+}
+
+#searchForm button {
+  padding: 8px 16px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  background-color: #3b2f2f;
+  color: #faf7f0;
+  border: 3px solid #3b2f2f;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  font-family: "DotGothic16", monospace, sans-serif;
+  letter-spacing: 1px;
+}
+
+#searchForm button:hover {
+  background-color: #6d584a;
+}
+
+#back,
+#go,
+#evolve {
+  font-size: 1.1rem;
+  font-weight: 700;
+  background-color: #3b2f2f;
+  color: #faf7f0;
+  border: 3px solid #3b2f2f;
+  border-radius: 6px;
+  padding: 8px 20px;
+  margin: 0 6px 15px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  font-family: "DotGothic16", monospace, sans-serif;
+  letter-spacing: 1px;
+  user-select: none;
+}
+
+#back:hover,
+#go:hover,
+#evolve:hover {
+  background-color: #6d584a;
+}
+
+#pokemonIdDisplay {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-top: 8px;
+  color: #3b2f2f;
+  letter-spacing: 2px;
+  user-select: none;
+  font-family: "DotGothic16", monospace, sans-serif;
+}
+
+//レスポンシブ
+@media (max-width: 480px) {
+  .container02 {
+    width: 90vw;
+    padding: 20px;
+  }
+
+  #pokemonImage {
+    width: 140px;
+  }
+
+  #searchForm button,
+  #back,
+  #go,
+  #evolve {
+    padding: 6px 12px;
+    font-size: 1rem;
+  }
+}

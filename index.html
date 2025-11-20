@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ポケモン進化確認ツール</title>
+    <meta name="description" content="JavaScriptの教科書を進めています。" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DotGothic16&display=swap"
+      rel="stylesheet"
+    />
+    <script src="js/script.js" type="module"></script>
+  </head>
+
+  <body>
+    <!-- <h1>コンソールを確認しましょう</h1> -->
+    <div class="container">
+      <div class="container02">
+        <h2 id="pokemonName"></h2>
+        <img id="pokemonImage" src="" alt="" />
+        <div class="line"></div>
+        <!-- ここに横線 -->
+        <p id="pokemonType"></p>
+
+        <form id="searchForm">
+          <input
+            type="number"
+            id="pokemonNumber"
+            placeholder="ばんごうをいれてね"
+          />
+          <button type="submit">けんさく</button>
+        </form>
+        <button id="back">◀ もどる</button>
+        <button id="go">すすむ ▶</button>
+        <button id="evolve">しんか</button>
+        <p id="pokemonIdDisplay"></p>
+      </div>
+    </div>
+  </body>
+</html>
